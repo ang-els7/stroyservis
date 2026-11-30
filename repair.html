@@ -1,4 +1,58 @@
-<main class="container page">
-  <h1>Калькулятор ремонта</h1>
-  <p class="muted">Каркас. Выбор направления ремонта, площади и видов работ — Итерация 2 (ИСР 3.4).</p>
-</main>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор ремонта — СтройСервис</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Строй<span>Сервис</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Проекты домов</a>
+        <a href="configurator.html">Конфигуратор</a>
+        <a href="repair.html" class="active">Ремонт</a>
+        <a href="request.html">Оставить заявку</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Калькулятор ремонта</h1>
+    <p class="muted">Укажите направление, площадь помещения и виды работ — получите предварительную стоимость.</p>
+
+    <form id="repairForm" class="repair-form">
+      <fieldset>
+        <legend>Направление ремонта</legend>
+        <div class="chips" id="repairTypes"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Площадь помещения, м²</legend>
+        <input type="number" id="repairArea" min="1" step="1" placeholder="Например, 18" required />
+      </fieldset>
+
+      <fieldset>
+        <legend>Виды работ</legend>
+        <div class="option-list" id="repairWorks"></div>
+      </fieldset>
+
+      <div class="repair-result" id="repairResult">
+        <p class="muted">Выберите виды работ, чтобы увидеть расчёт.</p>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2026 Учебный проект "СтройСервис"</p></div></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/repair.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

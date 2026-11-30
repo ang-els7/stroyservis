@@ -1,10 +1,54 @@
-<main class="container page">
-  <h1>Конфигуратор строительства</h1>
-  <p class="muted">Каркас. Пошаговый выбор проекта, комплектации, материалов и опций — Итерация 2 (ИСР 3.3).</p>
-  <div class="steps">
-    <span class="step active">1. Проект</span>
-    <span class="step">2. Комплектация</span>
-    <span class="step">3. Материалы</span>
-    <span class="step">4. Опции</span>
-  </div>
-</main>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Конфигуратор строительства — СтройСервис</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Строй<span>Сервис</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Проекты домов</a>
+        <a href="configurator.html" class="active">Конфигуратор</a>
+        <a href="repair.html">Ремонт</a>
+        <a href="request.html">Оставить заявку</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Конфигуратор строительства</h1>
+    <p class="muted">Шаг за шагом выберите проект, комплектацию, материалы и дополнительные опции.</p>
+
+    <div class="steps" id="steps">
+      <span class="step active" data-step="1">1. Проект</span>
+      <span class="step" data-step="2">2. Комплектация</span>
+      <span class="step" data-step="3">3. Материалы</span>
+      <span class="step" data-step="4">4. Опции</span>
+    </div>
+
+    <div class="configurator-layout">
+      <section class="configurator-main" id="configuratorMain"></section>
+      <aside class="configurator-summary" id="summary"></aside>
+    </div>
+
+    <div class="configurator-nav">
+      <button class="btn btn-outline-dark" id="prevBtn" type="button">Назад</button>
+      <button class="btn btn-primary" id="nextBtn" type="button">Далее</button>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2026 Учебный проект "СтройСервис"</p></div></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/configurator.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
