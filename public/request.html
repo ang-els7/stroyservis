@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Оставить заявку — СтройСервис</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Строй<span>Сервис</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Проекты домов</a>
+        <a href="configurator.html">Конфигуратор</a>
+        <a href="repair.html">Ремонт</a>
+        <a href="request.html" class="active">Оставить заявку</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Оставить заявку</h1>
+    <p class="muted">Проверьте параметры расчёта, заполните контакты — менеджер свяжется с вами.</p>
+
+    <div class="configurator-layout">
+      <section class="configurator-main">
+        <form id="requestForm" novalidate>
+          <fieldset>
+            <legend>Контактные данные</legend>
+            <label class="field">
+              <span>Имя *</span>
+              <input type="text" name="client_name" required minlength="2" />
+            </label>
+            <label class="field">
+              <span>Телефон *</span>
+              <input type="tel" name="client_phone" required placeholder="+7 999 123-45-67" />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="client_email" />
+            </label>
+            <label class="field">
+              <span>Комментарий</span>
+              <textarea name="comment" rows="3"></textarea>
+            </label>
+          </fieldset>
+
+          <div id="formErrors" class="form-errors" hidden></div>
+
+          <div class="configurator-nav">
+            <a class="btn btn-outline-dark" href="configurator.html">Назад к конфигуратору</a>
+            <button class="btn btn-outline-dark" type="button" id="downloadPdfBtn">Скачать смету (PDF)</button>
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+          </div>
+        </form>
+
+        <div id="successBlock" class="success-block" hidden>
+          <h2>Заявка отправлена</h2>
+          <p>Номер заявки: <strong id="requestId"></strong></p>
+          <p class="muted">Менеджер свяжется с вами в ближайшее время.</p>
+          <a class="btn btn-primary" href="index.html">На главную</a>
+        </div>
+      </section>
+
+      <aside class="configurator-summary" id="summary"></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2026 СтройСервис</p></div></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/request.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Админ-панель — СтройСервис</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Строй<span>Сервис</span></a>
+      <span class="badge">Админ-панель</span>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Заявки</h1>
+    <p class="muted">Список поступивших заявок. Смена статуса: Новая → В обработке → Завершена.</p>
+
+    <div class="admin-toolbar">
+      <div class="chips" id="statusFilter">
+        <button class="chip active" data-status="">Все</button>
+        <button class="chip" data-status="new">Новые</button>
+        <button class="chip" data-status="in_progress">В обработке</button>
+        <button class="chip" data-status="done">Завершённые</button>
+      </div>
+      <span id="stats" class="muted small"></span>
+    </div>
+
+    <div id="adminErrors" class="form-errors" hidden></div>
+    <div id="requestsTable"></div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2026 СтройСервис</p></div></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

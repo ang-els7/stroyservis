@@ -56,6 +56,9 @@
         <p class="summary-total">Итого: <strong>${formatPrice(result.total)}</strong></p>
         <p class="muted small">Расчёт предварительный. Точная стоимость — после заявки.</p>
       `;
+      resultEl.innerHTML += `
+        <a class="btn btn-primary" href="request.html?repair=1&area=${result.area}&works=${workIds.join(",")}">Отправить заявку</a>
+      `;
     } catch (e) {
       resultEl.innerHTML = `<p class="muted">${e.message}</p>`;
     }
