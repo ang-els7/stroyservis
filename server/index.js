@@ -16,10 +16,10 @@ app.use("/api/requests", requestsRouter);
 app.use("/api/estimate", estimateRouter);
 app.use("/api/admin", adminRouter);
 
-app.use(express.static(path.join(__dirname, "..", "public")));
+app.use(express.static(path.join(__dirname, "..", "docs")));
 
 app.get("/admin", (req, res) => {
-  res.sendFile(path.join(__dirname, "..", "public", "admin.html"));
+  res.sendFile(path.join(__dirname, "..", "docs", "admin.html"));
 });
 
 app.use((err, req, res, next) => {
